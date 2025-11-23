@@ -1,0 +1,390 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#05050a" />
+    <title>Turning Chaos into Constellations</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@500&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="./assets/css/styles.css" />
+  </head>
+  <body>
+    <!-- Floating background elements -->
+    <canvas id="particleCanvas" aria-hidden="true"></canvas>
+    <div class="floating-orbs" aria-hidden="true">
+      <span class="orb orb-one" data-speed="0.15"></span>
+      <span class="orb orb-two" data-speed="0.25"></span>
+      <span class="orb orb-three" data-speed="0.35"></span>
+    </div>
+
+    <!-- Navigation -->
+    <header class="site-header">
+      <div class="logo">Frot Tech</div>
+      <nav class="main-nav">
+        <a href="#about">About</a>
+        <a href="#projects">Projects</a>
+        <a href="#stack">Stack</a>
+        <a href="#services">Services</a>
+        <a href="#contact">Contact</a>
+      </nav>
+      <a class="ghost-btn" href="#contact">Let's talk</a>
+    </header>
+
+    <div class="scroll-progress" aria-hidden="true">
+      <span class="scroll-progress-bar"></span>
+    </div>
+
+    <main>
+      <!-- Hero Section -->
+      <section class="hero" id="hero" data-parallax>
+        <p class="eyebrow hero-eyebrow reveal" data-delay="0s">
+          Flutter & Native Android Engineer
+        </p>
+        <h1
+          class="hero-title reveal"
+          data-delay="0.1s"
+          aria-label="Building intelligent mobile applications"
+        >
+          Building <span class="line-break">intelligent</span> mobile
+          <br />
+          <span class="highlight typing" data-text="applications."></span>
+        </h1>
+        <p class="hero-subtitle reveal" data-delay="0.2s">
+          I fuse the cross-platform power of <strong>Flutter</strong> with the precision of <strong>Native Kotlin</strong>. 
+          Specializing in system-level <strong>overlays</strong>, real-time <strong>WebSocket</strong> streams, 
+          and robust <strong>API integrations</strong> that bring static pixels to life.
+        </p>
+        <div class="hero-cta reveal" data-delay="0.3s">
+          <a class="primary-btn" href="#projects">View Code</a>
+          <a class="secondary-btn" href="#about">My Tech Stack</a>
+        </div>
+        <div class="hero-pill-trail reveal" data-delay="0.35s">
+          <span class="pill">Flutter & Dart</span>
+          <span class="pill">Native Kotlin</span>
+          <span class="pill">Firebase Realtime</span>
+        </div>
+        
+        <div class="android-dev-panels reveal" data-delay="0.45s">
+          <div class="code-panel">
+            <div class="code-panel-header">
+              <span>lib/services/socket_stream.dart</span>
+              <span class="status-pill">Active</span>
+            </div>
+            <pre class="code-panel-body">
+<code>// Real-time WebSocket integration
+Stream&lt;LiveUpdate&gt; connectToStream() {
+  final socket = WebSocketChannel.connect(
+    Uri.parse('wss://api.app/v1/live')
+  );
+  
+  return socket.stream.map((data) {
+    // Parse overlay triggers
+    return OverlayParser.fromJson(data);
+  });
+}</code>
+            </pre>
+          </div>
+          <div class="device-stack" aria-hidden="true">
+            <div class="device device-phone">
+              <div class="device-screen">
+                <span class="screen-label">Android</span>
+                <span class="screen-pill">Overlay Service</span>
+                <span class="screen-metric">System Alert</span>
+              </div>
+            </div>
+            <div class="device device-fold">
+              <div class="device-screen">
+                <span class="screen-label">Flutter</span>
+                <span class="screen-pill">Responsive</span>
+                <span class="screen-metric">60fps UI</span>
+              </div>
+            </div>
+            <div class="device device-watch">
+              <div class="device-screen">
+                <span class="screen-label">Data</span>
+                <span class="screen-pill">Firebase</span>
+                <span class="screen-metric">Sync</span>
+              </div>
+            </div>
+          </div>
+        </div>
+        
+        <div class="scroll-indicator reveal" data-delay="0.55s" aria-hidden="true">
+          <span>Scroll to explore</span>
+          <div class="indicator-line">
+            <span></span>
+          </div>
+        </div>
+        
+        <div class="parallax-layers" aria-hidden="true">
+          <div class="layer layer-one" data-speed="-0.08"></div>
+          <div class="layer layer-two" data-speed="0.05"></div>
+          <div class="layer layer-three" data-speed="0.12"></div>
+        </div>
+      </section>
+
+    <!-- Stack Section -->
+      <section class="section stack" id="stack">
+        <div class="section-header">
+          <p class="eyebrow">My Tech Stack</p>
+          <h2>Engineered for performance & scalability</h2>
+        </div>
+        <div class="stack-grid">
+          <article class="stack-card">
+            <div class="stack-icon">◎</div>
+            <h3>Hybrid & Native</h3>
+            <p>
+              Developing high-fidelity apps using <strong>Flutter</strong> for cross-platform speed and <strong>Kotlin</strong> for native system-level features.
+            </p>
+            <div class="chip-row">
+              <span class="chip">Flutter</span>
+              <span class="chip">Dart</span>
+              <span class="chip">Kotlin</span>
+            </div>
+          </article>
+          <article class="stack-card">
+            <div class="stack-icon">◇</div>
+            <h3>Backend & Data</h3>
+            <p>
+              Architecting real-time data layers. Handling complex <strong>API integrations</strong> and synchronizing states across devices.
+            </p>
+            <div class="chip-row">
+              <span class="chip">Firebase</span>
+              <span class="chip">REST APIs</span>
+              <span class="chip">WebSockets</span>
+            </div>
+          </article>
+          <article class="stack-card">
+            <div class="stack-icon">✦</div>
+            <h3>System Features</h3>
+            <p>
+              Going beyond standard UI. Building background services, <strong>screen overlays</strong>, and handling platform channels.
+            </p>
+            <div class="chip-row">
+              <span class="chip">Android Services</span>
+              <span class="chip">System Alert Window</span>
+            </div>
+          </article>
+          <article class="stack-card">
+            <div class="stack-icon">∞</div>
+            <h3>Architecture</h3>
+            <p>
+              Writing clean, maintainable code using industry-standard patterns to ensure the app scales easily.
+            </p>
+            <div class="chip-row">
+              <span class="chip">MVVM</span>
+              <span class="chip">Clean Arch</span>
+              <span class="chip">Provider/GetX</span>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <!-- About Section -->
+      <section class="section about" id="about">
+        <div class="section-header">
+          <p class="eyebrow">About</p>
+          <h2>Weaving Android galaxies that feel alive</h2>
+        </div>
+        <div class="about-grid">
+          <div class="about-text reveal">
+            <p>
+              I sculpt pocket-sized skies where gestures bloom into meaning. Each
+              swipe releases a trail of aurora, every tap hums with a soft pulse,
+              and interfaces breathe like living constellations.
+            </p>
+            <p>
+              Together with visionary founders, I translate the rhythm of a city
+              into adaptive Android canvases—distilling complexity into sensing,
+              fluid interactions that linger long after the screen dims.
+            </p>
+          </div>
+          <div class="about-card reveal">
+            <div class="card-glass">
+              <p class="card-title">Design Philosophy</p>
+              <p>
+                Balance intuition with intention. Leave room for wonder.
+                Celebrate calm technology. Honor the user with seamless beauty.
+              </p>
+              <div class="signature">— Crafted with stardust</div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Projects Section -->
+      <section class="section projects" id="projects">
+        <div class="section-header">
+          <p class="eyebrow">Selected Work</p>
+          <h2>Android-first journeys crafted for touch</h2>
+        </div>
+        <div class="project-grid">
+          <article class="project-card reveal" data-delay="0s">
+            <div class="project-image gradient-one"></div>
+            <div class="project-content">
+              <h3>Nebula Courier</h3>
+              <p>
+                Context-aware parcel tracking where riders feel flowing haptics
+                and adaptive map gradients across foldable Android displays.
+              </p>
+              <div class="project-actions">
+                <a href="#" class="primary-btn subtle">View Demo</a>
+                <a href="#" class="secondary-btn subtle">View Code</a>
+              </div>
+            </div>
+          </article>
+          <article class="project-card reveal" data-delay="0.1s">
+            <div class="project-image gradient-two"></div>
+            <div class="project-content">
+              <h3>Prism Lanes</h3>
+              <p>
+                A sensorial commerce playground where shoppers browse via aerial
+                carousels, guided by subtle tilt parallax and lyrical motion.
+              </p>
+              <div class="project-actions">
+                <a href="#" class="primary-btn subtle">View Demo</a>
+                <a href="#" class="secondary-btn subtle">View Code</a>
+              </div>
+            </div>
+          </article>
+          <article class="project-card reveal" data-delay="0.2s">
+            <div class="project-image gradient-three"></div>
+            <div class="project-content">
+              <h3>Echo Verse</h3>
+              <p>
+                A meditative journaling app translating ambient sound into living
+                typography and chromatic pulses synchronized with breathing.
+              </p>
+              <div class="project-actions">
+                <a href="#" class="primary-btn subtle">View Demo</a>
+                <a href="#" class="secondary-btn subtle">View Code</a>
+              </div>
+            </div>
+          </article>
+          <article class="project-card reveal" data-delay="0.3s">
+            <div class="project-image gradient-four"></div>
+            <div class="project-content">
+              <h3>Nova Garden</h3>
+              <p>
+                A collaborative sketch garden where stylus strokes bloom into
+                layered petals, built for tablets with spatial audio cues.
+              </p>
+              <div class="project-actions">
+                <a href="#" class="primary-btn subtle">View Demo</a>
+                <a href="#" class="secondary-btn subtle">View Code</a>
+              </div>
+            </div>
+          </article>
+          <article class="project-card reveal" data-delay="0.4s">
+            <div class="project-image gradient-five"></div>
+            <div class="project-content">
+              <h3>Aurora Relay</h3>
+              <p>
+                A wellness companion that choreographs sunrise gradients, gentle
+                vibrations, and story-driven reminders for mindful mornings.
+              </p>
+              <div class="project-actions">
+                <a href="#" class="primary-btn subtle">View Demo</a>
+                <a href="#" class="secondary-btn subtle">View Code</a>
+              </div>
+            </div>
+          </article>
+          <article class="project-card reveal" data-delay="0.5s">
+            <div class="project-image gradient-six"></div>
+            <div class="project-content">
+              <h3>Solstice Loom</h3>
+              <p>
+                A storytelling reader for wearable Android surfaces, weaving
+                kinetic typography with gesture-responsive light.
+              </p>
+              <div class="project-actions">
+                <a href="#" class="primary-btn subtle">View Demo</a>
+                <a href="#" class="secondary-btn subtle">View Code</a>
+              </div>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <!-- Services Section -->
+      <section class="section services" id="services">
+        <div class="section-header">
+          <p class="eyebrow">What I Do</p>
+          <h2>Crafting tactile Android experiences end-to-end</h2>
+        </div>
+        <div class="service-grid">
+          <div class="service-card reveal">
+            <div class="icon" aria-hidden="true">✦</div>
+            <h3>Interface Architecture</h3>
+            <p>
+              Mapping Compose-friendly flows that honor thumb reach, delightful
+              motion, and accessible typography.
+            </p>
+          </div>
+          <div class="service-card reveal">
+            <div class="icon" aria-hidden="true">▱</div>
+            <h3>Creative Engineering</h3>
+            <p>
+              Building silky Android surfaces filled with Material layers,
+              physics-driven depth, and adaptive haptics.
+            </p>
+          </div>
+          <div class="service-card reveal">
+            <div class="icon" aria-hidden="true">◔</div>
+            <h3>Art Direction</h3>
+            <p>
+              Shaping Material color stories, iconography, and motion systems
+              that feel unmistakably modern.
+            </p>
+          </div>
+          <div class="service-card reveal">
+            <div class="icon" aria-hidden="true">∞</div>
+            <h3>Immersive Labs</h3>
+            <p>
+              Prototyping sensor-aware gestures, on-device ML cues, and ambient
+              stories that echo through space.
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <!-- Contact Section -->
+      <section class="section contact" id="contact">
+        <div class="section-header">
+          <p class="eyebrow">Contact</p>
+          <h2>Let’s build constellations together</h2>
+        </div>
+        <p class="contact-text">
+          Email me at <a href="mailto:hello@frot.studio">hello@frot.studio</a>
+          and let's architect Android experiences that feel native, alive, and
+          future-proof across every device class.
+        </p>
+        <div class="contact-actions">
+          <a class="primary-btn" href="mailto:hello@frot.studio">Email</a>
+          <a class="secondary-btn" href="https://www.linkedin.com" target="_blank" rel="noreferrer noopener"
+            >LinkedIn</a
+          >
+          <a class="secondary-btn" href="https://www.instagram.com" target="_blank" rel="noreferrer noopener"
+            >Instagram</a
+          >
+          <a class="secondary-btn" href="https://x.com" target="_blank" rel="noreferrer noopener">X / Twitter</a>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <p>© <span id="year"></span> Frot Studio. All constellations reserved.</p>
+    </footer>
+
+    <script src="./assets/js/app.js" defer></script>
+  </body>
+</html>
